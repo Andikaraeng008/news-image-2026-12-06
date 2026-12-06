@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![Rank](https://make.fun/badge/news-image-20261206/Andikaraeng008/news-image-2026-12-06/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![Reward](https://make.fun/badge/news-image-20261206/Andikaraeng008/news-image-2026-12-06/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
 # THE WORLD TODAY — 6 December 2026
 
 Entry for the Make.fun daily newspaper image bounty
